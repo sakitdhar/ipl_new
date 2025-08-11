@@ -74,6 +74,7 @@ The application is configured to:
 4. Enter the target score
 5. Enter current score, wickets, and overs
 6. Click "Predict Probability" to see winning chances
+   
 
 ## Model Information
 
